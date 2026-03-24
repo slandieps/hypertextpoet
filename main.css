@@ -1,0 +1,42 @@
+/* General Content Area */
+body{
+    font-family: "Cavalhatriz";
+    font-size: 22pt;
+    color: red;
+        
+    height: 100vh;
+    padding:0;
+    margin:0;
+    }
+
+/* Link Styling */
+a:link{
+    padding: 7px;
+    display: inline;
+    width: 100px;
+    height: 35px;
+}
+
+/* Unvisited Link */
+  a:link {
+    color: black;
+    text-decoration: none;
+  }
+   
+  /* Visited Link */
+  a:visited {
+    color: black;
+    text-decoration: none;
+  } 
+  
+  /* Mouse Over Link */
+  a:hover {
+    color: red;
+    text-decoration: none;
+  }
+  
+  /* Selected Link */
+  a:active {
+    color: red;
+    text-decoration: none;
+  }
